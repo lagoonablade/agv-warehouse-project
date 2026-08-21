@@ -67,7 +67,7 @@ Project Manager (планирование, управление бюджетом
 
 ## Контакты
 
-**Telegram:** [@lagoonablade]  
+**Telegram:** @lagoonablvd  
 **Email:** lagoonablade21@gmail.com  
 **GitHub:** [lagoonablade](https://github.com/lagoonablade)
 
